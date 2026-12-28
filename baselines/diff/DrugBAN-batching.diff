@@ -1,0 +1,27 @@
+--- project/run_neural.py
++++ project/run_neural_bn_tail.py
+@@ -1,8 +1,19 @@
++def training_parts(rows, size):
++    """Keep order and every example, repartition only a final singleton."""
++    if len(rows) < 2 or size < 2:
++        raise ValueError("BatchNorm training requires at least two samples")
++    start = 0
++    while start < len(rows):
++        remaining = len(rows) - start
++        take = min(remaining, size)
++        if remaining == size + 1:
++            take = 3 if size == 2 else size - 1
++        yield rows[start:start + take]
++        start += take
++
+ def ordered_batches(rows, batch_size, seed, max_batches=None):
+     order = np.random.default_rng(seed).permutation(len(rows))
+-    batches = 0
+-    for start in range(0, len(order), batch_size):
+-        if max_batches is not None and batches >= max_batches:
++    for index, batch in enumerate(training_parts(order, batch_size)):
++        if max_batches is not None and index >= max_batches:
+             break
+-        yield [rows[int(index)] for index in order[start:start + batch_size]]
+-        batches += 1
++        yield [rows[int(i)] for i in batch]

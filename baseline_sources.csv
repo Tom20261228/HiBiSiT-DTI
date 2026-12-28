@@ -1,0 +1,10 @@
+method,upstream_revision
+3DICE,https://github.com/austinatose/3DICE/tree/74c53efc922e61b35f028b458cdef27489e0c2aa
+DrugBAN,https://github.com/peizhenbai/DrugBAN/tree/9923f8c99959e00263103ff9ac61ba0eaccc8e02
+HyperAttentionDTI,https://zenodo.org/records/5039589
+DTIAM,https://github.com/CSUBioGroup/DTIAM/tree/61d68b8148a86b2aea657a3e9d707a491de70ad8
+DeepConv-DTI,https://github.com/GIST-CSBL/DeepConv-DTI/tree/527d0fa049caed96b7fcab09151f870c025dddb2
+DeepDTA-binary,https://github.com/hkmztrk/DeepDTA/tree/a546a8433a6822e958f36171c4356ad6f414d623
+NRLMF-inductive,https://github.com/stephenliu0423/PyDTI/tree/96b132d86f5f45e0520b9edbec4a8b87e31db107
+Komet-inductive,https://github.com/Guichaoua/komet/tree/83dcd0c15d4942e6c85430c89431e94c96027c39
+ConPLex-filtered,https://github.com/samsledje/ConPLex/tree/ccd8c804a76dff41649e58f692293b55c8907129
