@@ -1,0 +1,13 @@
+{
+  "evaluate_v7.py": "c3fbe71a6bfd9986e30f84afd655a1c860a754faf5a96791a834b398e45b0a67",
+  "evaluate_v8.py": "ba009f75a5af1b34a536c04ed39e9d2efd1d80fc3089ddfd23ecd99c0f4f10bf",
+  "alignment.py": "359928fd4d70e9e08809218431e5858cd9872d3d554b7c0b2d738924cbabe6d3",
+  "sequence.py": "ba2111d0273d14cf748962f0739a88b2c4d81afc97f036e3988f63fb2a68fbc5",
+  "target_evidence.py": "23e751e60e5adb2e9de9e4894c27a98f14db7ff704313dc45f0e2d9d11cb90fa",
+  "fast_evidence.py": "8a67368669623c553c2214234e13749063aa2c5662cc56ba678aa50410504dbd",
+  "shared.py": "e732947bb3de72421b2e5c47bbda6bab1cda698e7569780d80f8084432bc9fc9",
+  "cd_model.py": "e8ff7bc3d572adccf91d0b86532aa5213caecf8f982d2f59bcc90876ae5cfae9",
+  "protein.py": "18a3d5f5a531abbccafb75e552a104288f56458d978b9c4a5be0e49359a85f9a",
+  "figures.py": "73fd2dcef700d243486a6089f4d852ba7fb46378c061ab65cc4e4ded2ecf27ca",
+  "README.md": "8999e695597b9883cbae85fae94eebdf9ff7e89188b479243cec9bffbda45e9b"
+}
